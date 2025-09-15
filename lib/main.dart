@@ -1,5 +1,6 @@
 import 'package:e_commerce/ui/auth/login/login_screen.dart';
 import 'package:e_commerce/ui/auth/register/register_screen.dart';
+import 'package:e_commerce/ui/home/home_screen.dart';
 import 'package:e_commerce/utils/app_routes.dart';
 import 'package:flutter/material.dart';
 
@@ -18,6 +19,8 @@ class MyApp extends StatelessWidget{
       routes: {
         AppRoutes.loginRoute :(context)=>LoginScreen(),
         AppRoutes.registerRoute :(context)=>RegisterScreen(),
+        AppRoutes.homeRoute :(context)=>HomeScreen(),
+
       },
     );
   }
